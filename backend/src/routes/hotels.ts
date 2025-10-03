@@ -120,6 +120,7 @@ router.post(
     };
 
     res.send(response);
+    res.status(200).send();
   }
 );
 
